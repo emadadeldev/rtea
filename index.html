@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
-  <title>Red Dead Redemption 2 تعريب</title>
+  <title>Red Dead Redemption 2 تعريب </title>
 
   <!-- ===== BASIC SEO ===== -->
   <meta name="title" content="Red Dead Redemption 2 تعريب">
@@ -18,21 +18,13 @@
   <link rel="me" href="https://github.com/emadadeldev">
   <link rel="author" href="https://github.com/emadadeldev">
 
-  <!-- ===== SCHEMA.ORG MARKUP ===== -->
+  <!-- ===== SCHEMA.ORG ===== -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "author": {
-      "@type": "Person",
-      "name": "Emad Adel",
-      "url": "https://github.com/emadadeldev"
-    },
-    "creator": {
-      "@type": "Person",
-      "name": "Emad Adel",
-      "url": "https://github.com/emadadeldev"
-    },
+    "author": { "@type": "Person", "name": "Emad Adel", "url": "https://github.com/emadadeldev" },
+    "creator": { "@type": "Person", "name": "Emad Adel", "url": "https://github.com/emadadeldev" },
     "name": "Red Dead Redemption 2 تعريب",
     "description": "تعريب Red Dead Redemption 2 عماد عادل",
     "url": "https://emadadeldev.github.io/rtea/"
@@ -45,897 +37,35 @@
   <meta property="og:title" content="Red Dead Redemption 2 تعريب">
   <meta property="og:description" content="تعريب Red Dead Redemption 2 عماد عادل">
   <meta property="og:image" content="https://emadadeldev.github.io/rtea/assets/preview/pausemenu.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
 
   <!-- ===== TWITTER ===== -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:url" content="https://emadadeldev.github.io/rtea/">
   <meta name="twitter:title" content="Red Dead Redemption 2 تعريب">
   <meta name="twitter:description" content="تعريب Red Dead Redemption 2 عماد عادل">
   <meta name="twitter:image" content="https://emadadeldev.github.io/rtea/assets/preview/twitter-image.jpg">
 
-  <!-- ===== CANONICAL & ICONS ===== -->
   <link rel="canonical" href="https://emadadeldev.github.io/rtea/">
   <link rel="icon" type="image/png" href="assets/preview/RDR2.png">
   <link rel="apple-touch-icon" href="assets/preview/RDR2.png">
 
-  <!-- ===== THEME ===== -->
-  <meta name="theme-color" content="#e67e22">
-  <meta name="msapplication-navbutton-color" content="#e67e22">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <meta name="format-detection" content="telephone=no">
-  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="theme-color" content="#c0392b">
 
   <!-- ===== FONTS ===== -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap" rel="stylesheet">
-
-  <style>
-    /* ===== RESET & BASE ===== */
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      font-family: 'Cairo', sans-serif;
-      background: #0a0908;
-      color: #f0e6d3;
-      min-height: 100vh;
-      overflow-x: hidden;
-      position: relative;
-    }
-
-    /* ===== BACKGROUND SLIDESHOW ===== */
-    .bg-slideshow {
-      position: fixed;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      z-index: 0;
-      opacity: 0.35;
-      overflow: hidden;
-    }
-
-    .bg-slide {
-      position: absolute;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      background-size: cover;
-      background-position: center;
-      opacity: 0;
-      transition: opacity 1.5s ease-in-out;
-      pointer-events: none;
-    }
-
-    .bg-slide.active {
-      opacity: 0.35;
-    }
-
-    /* ===== SCROLL SNAP CONTAINER ===== */
-    .scroll-container {
-      position: relative;
-      z-index: 1;
-      height: 100vh;
-      overflow-y: scroll;
-      scroll-snap-type: y mandatory;
-      scroll-behavior: smooth;
-      /* ===== HIDE SCROLLBAR ===== */
-      scrollbar-width: none; /* Firefox */
-      -ms-overflow-style: none; /* IE and Edge */
-    }
-
-    .scroll-container::-webkit-scrollbar {
-      display: none; /* Chrome, Safari, Opera */
-    }
-
-    .section {
-      height: 100vh;
-      scroll-snap-align: start;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      padding: 20px 24px;
-      position: relative;
-      overflow-y: auto;
-    }
-
-    /* ===== SECTION 1: HERO & DOWNLOAD ===== */
-    .section-download .hero {
-      text-align: center;
-      padding: 10px 0;
-      width: 100%;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-    }
-
-    .subtitle img {
-      height: auto;
-      max-width: 530px;
-      width: 100%;
-      filter: drop-shadow(0 4px 20px rgba(230, 126, 34, 0.3));
-    }
-
-    /* ===== TABS (GENERAL) ===== */
-    .tabs-container {
-      border-radius: 16px;
-      padding: 28px 24px;
-      margin: 16px auto 0;
-      max-width: 650px;
-      width: 100%;
-    }
-
-    .tabs {
-      display: flex;
-      justify-content: center;
-      gap: 8px;
-      margin-bottom: 24px;
-      flex-wrap: wrap;
-    }
-
-    .tab-btn {
-      background-color: #0a0a0a66;
-      border: 2px solid transparent;
-      color: white;
-      padding: 8px 28px;
-      border-radius: 50px;
-      font-family: 'Cairo', sans-serif;
-      font-size: 15px;
-      font-weight: 600;
-      cursor: pointer;
-      transition: all 0.3s ease;
-    }
-
-    .tab-btn:hover {
-      background: rgba(230, 126, 34, 0.15);
-      color: #f0e6d3;
-      transform: translateY(-2px);
-    }
-
-    .tab-btn.active {
-      background: #c0392b;
-      color: #fff;
-      border-color: #e74c3c;
-    }
-
-    .tab-content {
-      display: none;
-      animation: fadeIn 0.4s ease;
-    }
-
-    .tab-content.active {
-      display: block;
-    }
-
-    @keyframes fadeIn {
-      from { opacity: 0; transform: translateY(10px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
-
-    /* ===== DOWNLOAD SECTION ===== */
-    .download-btn {
-      display: inline-block;
-      background: linear-gradient(135deg, #c0392b, #e74c3c);
-      color: #fff;
-      padding: 14px 44px;
-      border-radius: 50px;
-      font-size: 18px;
-      font-weight: 700;
-      text-decoration: none;
-      transition: all 0.3s ease;
-      font-family: 'Cairo', sans-serif;
-    }
-
-    .download-btn:hover {
-      transform: translateY(-3px) scale(1.02);
-      box-shadow: 0 6px 30px rgba(192, 57, 43, 0.4);
-    }
-
-    .code-box {
-      background: rgba(0, 0, 0, 0.6);
-      border: 1px solid rgba(230, 126, 34, 0.15);
-      border-radius: 10px;
-      padding: 18px 0px 18px 18px;
-      margin: 8px 0 2px;
-      overflow-x: auto;
-      direction: ltr;
-      text-align: left;
-    }
-
-    .code-box code {
-      color: #f0c080;
-      font-family: 'Courier New', monospace;
-      font-size: 14px;
-      word-break: break-all;
-    }
-
-    .steps p {
-      font-size: 15px;
-      color: #d0c8b8;
-      text-align: right;
-      line-height: 2;
-      padding-right: 4px;
-    }
-
-    .steps b {
-      color: red;
-    }
-
-    /* ===== DOWNLOAD COUNTER ===== */
-    .download-counter {
-      margin-top: 20px;
-      padding: 10px 28px;
-      background: rgba(0, 0, 0, 0.4);
-      border-radius: 50px;
-      border: 1px solid rgba(230, 126, 34, 0.15);
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      font-size: 15px;
-      color: #f0e6d3;
-    }
-
-    .download-counter .number {
-      font-weight: 700;
-      color: #e67e22;
-      font-size: 18px;
-      direction: ltr;
-      unicode-bidi: plaintext;
-    }
-
-    .download-counter .icon {
-      font-size: 20px;
-    }
-
-    /* ===== SCROLL DOWN INDICATOR ===== */
-    .scroll-indicator {
-      position: absolute;
-      bottom: 30px;
-      left: 50%;
-      transform: translateX(-50%);
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 6px;
-      opacity: 1;
-      transition: opacity 0.8s ease;
-      cursor: pointer;
-      z-index: 5;
-    }
-
-    .scroll-indicator.hidden {
-      opacity: 0;
-      pointer-events: none;
-    }
-
-    .scroll-indicator .arrow {
-      width: 24px;
-      height: 24px;
-      border-right: 2px solid rgba(255, 255, 255, 0.5);
-      border-bottom: 2px solid rgba(255, 255, 255, 0.5);
-      transform: rotate(45deg);
-      animation: bounceArrow 2s infinite;
-    }
-
-    .scroll-indicator .label {
-      color: rgba(255, 255, 255, 0.3);
-      font-size: 12px;
-      font-weight: 500;
-      letter-spacing: 1px;
-    }
-
-    @keyframes bounceArrow {
-      0%, 100% { transform: rotate(45deg) translate(0, 0); opacity: 0.5; }
-      50% { transform: rotate(45deg) translate(8px, 8px); opacity: 1; }
-    }
-
-    /* ===== GALLERY ===== */
-    .gallery-section {
-      max-width: 600px;
-      width: 100%;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      margin-top: 20px;
-    }
-
-    .gallery-title {
-      font-size: 18px;
-      font-weight: 700;
-      color: red;
-      display: inline-block;
-      margin-bottom: 10px;
-      position: relative;
-    }
-
-    .gallery-title::after {
-      content: '';
-      position: absolute;
-      bottom: -6px;
-      left: 50%;
-      transform: translateX(-50%);
-      width: 50%;
-      height: 2px;
-      background: linear-gradient(90deg, transparent, #e67e22, transparent);
-      border-radius: 2px;
-    }
-
-    .gallery-container {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 10px;
-      max-width: 420px;
-      margin: 0 auto;
-      width: 100%;
-    }
-
-    .gallery-card {
-      border-radius: 10px;
-      overflow: hidden;
-      border: 1px solid rgba(255, 255, 255, 0.06);
-      transition: all 0.3s ease;
-      background: rgba(0, 0, 0, 0.3);
-      aspect-ratio: 16/9;
-      cursor: pointer;
-    }
-
-    .gallery-card:hover {
-      transform: scale(1.04);
-      border-color: rgba(230, 126, 34, 0.3);
-      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
-    }
-
-    .gallery-img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-      transition: transform 0.3s ease;
-    }
-
-    .gallery-card:hover .gallery-img {
-      transform: scale(1.06);
-    }
-
-    /* ===== LIGHTBOX ===== */
-    .lightbox {
-      display: none;
-      position: fixed;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      background: rgba(0, 0, 0, 0.92);
-      z-index: 1000;
-      justify-content: center;
-      align-items: center;
-      flex-direction: column;
-      backdrop-filter: blur(4px);
-      padding: 20px;
-    }
-    .lightbox.active {
-      display: flex;
-    }
-    .lightbox img {
-      max-width: 95%;
-      max-height: 90vh;
-      object-fit: contain;
-      border-radius: 8px;
-      box-shadow: 0 8px 40px rgba(0,0,0,0.8);
-      border: 1px solid rgba(255,255,255,0.05);
-    }
-    .lightbox .close-btn {
-      position: absolute;
-      top: 20px;
-      left: 30px;
-      font-size: 2.8rem;
-      color: #ccc;
-      cursor: pointer;
-      background: none;
-      border: none;
-      font-weight: 300;
-      transition: color 0.2s;
-      line-height: 1;
-    }
-    .lightbox .close-btn:hover {
-      color: #fff;
-    }
-    .lightbox .counter {
-      position: absolute;
-      bottom: 30px;
-      left: 50%;
-      transform: translateX(-50%);
-      color: rgba(255,255,255,0.5);
-      font-size: 0.9rem;
-      font-family: 'Cairo', sans-serif;
-      background: rgba(0,0,0,0.5);
-      padding: 6px 18px;
-      border-radius: 40px;
-      letter-spacing: 1px;
-    }
-    .lightbox .nav-arrow {
-      position: absolute;
-      top: 50%;
-      transform: translateY(-50%);
-      color: rgba(255,255,255,0.3);
-      font-size: 3rem;
-      cursor: pointer;
-      background: none;
-      border: none;
-      padding: 0 20px;
-      transition: color 0.2s;
-      user-select: none;
-    }
-    .lightbox .nav-arrow:hover {
-      color: #fff;
-    }
-    .lightbox .prev {
-      left: 10px;
-    }
-    .lightbox .next {
-      right: 10px;
-    }
-    @media (max-width: 600px) {
-      .lightbox .nav-arrow {
-        font-size: 2rem;
-        padding: 0 10px;
-      }
-      .lightbox .close-btn {
-        top: 10px;
-        left: 16px;
-        font-size: 2rem;
-      }
-      .lightbox .counter {
-        bottom: 16px;
-        font-size: 0.7rem;
-        padding: 4px 12px;
-      }
-    }
-
-    /* ===== COMMENTS SECTION ===== */
-    .comments-section {
-      max-width: 750px;
-      width: 100%;
-      padding: 20px 24px;
-      text-align: center;
-      border-radius: 12px;
-      background: rgba(0, 0, 0, 0.3);
-      backdrop-filter: blur(6px);
-      border: 1px solid rgba(255, 255, 255, 0.04);
-    }
-
-    .comments-section h3 {
-      color: red;
-      font-weight: 700;
-      font-size: 20px;
-      margin-bottom: 12px;
-    }
-
-    .comment-slider {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 2px 0;
-    }
-
-    .comment-display {
-      flex: 1;
-      min-height: 80px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 8px 10px;
-    }
-
-    .comment-text {
-      color: #f0e6d3;
-      font-size: 16px;
-      transition: opacity 0.25s ease;
-      font-style: italic;
-      text-shadow: 0 2px 12px rgba(0, 0, 0, 0.9), 0 0 30px rgba(0, 0, 0, 0.5);
-      max-width: 650px;
-      line-height: 1.8;
-    }
-
-    .comment-text::before {
-      content: '"';
-      color: red;
-      margin-left: 4px;
-    }
-
-    .comment-text::after {
-      content: '"';
-      color: red;
-      margin-right: 4px;
-    }
-
-    .comment-counter {
-      margin-top: 8px;
-      color: rgba(255, 255, 255, 0.25);
-      font-size: 12px;
-      letter-spacing: 2px;
-      font-weight: 500;
-    }
-
-    .comment-dots {
-      display: flex;
-      justify-content: center;
-      gap: 8px;
-      margin-top: 8px;
-    }
-
-    .dot {
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: rgba(255, 255, 255, 0.12);
-      transition: all 0.3s ease;
-      cursor: pointer;
-      border: none;
-    }
-
-    .dot.active {
-      background: red;
-      transform: scale(1.3);
-    }
-
-    .dot:hover {
-      background: rgba(230, 126, 34, 0.5);
-    }
-
-    /* ===== FOOTER ===== */
-    .footer {
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      gap: 18px;
-      padding: 16px 0 10px;
-      flex-wrap: wrap;
-      width: 100%;
-    }
-
-    .footer a {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      width: 40px;
-      height: 40px;
-      border-radius: 50%;
-      background: rgba(255, 255, 255, 0.05);
-      transition: all 0.3s ease;
-      border: 1px solid rgba(255, 255, 255, 0.05);
-    }
-
-    .footer a:hover {
-      background: rgba(230, 126, 34, 0.15);
-      border-color: #e67e22;
-      transform: translateY(-3px);
-    }
-
-    .footer svg {
-      width: 20px;
-      height: 20px;
-      fill: #666;
-      transition: fill 0.3s ease;
-    }
-
-    .footer a:hover svg {
-      fill: #e67e22;
-    }
-
-    .copyright {
-      text-align: center;
-      color: white;
-      font-size: 13px;
-      line-height: 1.6;
-      padding: 4px 0 2px;
-      width: 100%;
-    }
-
-    .copyright strong {
-      color: #e67e22;
-    }
-
-    /* ===== NAVIGATION DOTS (SIDE) ===== */
-    .nav-dots {
-      position: fixed;
-      right: 20px;
-      top: 50%;
-      transform: translateY(-50%);
-      z-index: 100;
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
-
-    .nav-dot {
-      width: 12px;
-      height: 12px;
-      border-radius: 50%;
-      background: rgba(255, 255, 255, 0.15);
-      border: 2px solid rgba(255, 255, 255, 0.1);
-      cursor: pointer;
-      transition: all 0.3s ease;
-      position: relative;
-    }
-
-    .nav-dot:hover {
-      background: rgba(230, 126, 34, 0.4);
-      border-color: #e67e22;
-    }
-
-    .nav-dot.active {
-      background: red;
-      border-color: #e74c3c;
-      transform: scale(1.25);
-      box-shadow: 0 0 20px rgba(192, 57, 43, 0.3);
-    }
-
-    .nav-dot .tooltip {
-      position: absolute;
-      right: 24px;
-      top: 50%;
-      transform: translateY(-50%);
-      background: rgba(0, 0, 0, 0.8);
-      color: #f0e6d3;
-      padding: 4px 12px;
-      border-radius: 6px;
-      font-size: 12px;
-      white-space: nowrap;
-      opacity: 0;
-      pointer-events: none;
-      transition: opacity 0.3s ease;
-      font-family: 'Cairo', sans-serif;
-    }
-
-    .nav-dot:hover .tooltip {
-      opacity: 1;
-    }
-
-    /* ===== RESPONSIVE ===== */
-    @media (max-width: 768px) {
-      .section {
-        padding: 16px 14px;
-      }
-
-      .subtitle img {
-        max-width: 240px;
-      }
-
-      .tabs-container {
-        padding: 18px 14px;
-        margin: 12px 0;
-        border-radius: 12px;
-      }
-
-      .tab-btn {
-        padding: 6px 18px;
-        font-size: 13px;
-      }
-
-      .download-btn {
-        padding: 12px 28px;
-        font-size: 16px;
-      }
-
-      .download-counter {
-        font-size: 13px;
-        padding: 8px 18px;
-        margin-top: 16px;
-      }
-
-      .download-counter .number {
-        font-size: 16px;
-      }
-
-      .scroll-indicator .arrow {
-        width: 20px;
-        height: 20px;
-      }
-
-      .scroll-indicator .label {
-        font-size: 10px;
-      }
-
-      .gallery-container {
-        gap: 8px;
-        max-width: 100%;
-      }
-
-      .gallery-title {
-        font-size: 16px;
-      }
-
-      .gallery-section {
-        margin-top: 16px;
-      }
-
-      .comments-section {
-        padding: 16px 14px;
-      }
-
-      .comment-text {
-        font-size: 15px;
-        line-height: 1.7;
-      }
-
-      .comment-display {
-        min-height: 65px;
-      }
-
-      .comments-section h3 {
-        font-size: 18px;
-      }
-
-      .code-box code {
-        font-size: 12px;
-      }
-
-      .nav-dots {
-        right: 8px;
-        gap: 10px;
-      }
-
-      .nav-dot {
-        width: 10px;
-        height: 10px;
-      }
-
-      .nav-dot .tooltip {
-        display: none;
-      }
-
-      .footer {
-        gap: 14px;
-        padding: 12px 0 8px;
-      }
-
-      .footer a {
-        width: 36px;
-        height: 36px;
-      }
-
-      .footer svg {
-        width: 18px;
-        height: 18px;
-      }
-
-      .copyright {
-        font-size: 12px;
-      }
-    }
-
-    @media (max-width: 480px) {
-      .section {
-        padding: 12px 10px;
-      }
-
-      .tab-btn {
-        padding: 4px 12px;
-        font-size: 11px;
-      }
-
-      .download-btn {
-        padding: 10px 20px;
-        font-size: 14px;
-      }
-
-      .download-counter {
-        font-size: 11px;
-        padding: 6px 14px;
-        margin-top: 12px;
-      }
-
-      .download-counter .number {
-        font-size: 14px;
-      }
-
-      .scroll-indicator .arrow {
-        width: 16px;
-        height: 16px;
-      }
-
-      .scroll-indicator .label {
-        font-size: 9px;
-      }
-
-      .gallery-container {
-        grid-template-columns: repeat(3, 1fr);
-        gap: 6px;
-        max-width: 100%;
-      }
-
-      .gallery-section {
-        margin-top: 12px;
-      }
-
-      .comment-text {
-        font-size: 13px;
-        line-height: 1.6;
-      }
-
-      .comment-display {
-        min-height: 50px;
-      }
-
-      .comments-section h3 {
-        font-size: 16px;
-      }
-
-      .comments-section {
-        padding: 12px 10px;
-      }
-
-      .tabs {
-        gap: 4px;
-      }
-
-      .code-box {
-        padding: 10px 12px;
-      }
-
-      .code-box code {
-        font-size: 11px;
-      }
-
-      .subtitle img {
-        max-width: 180px;
-      }
-
-      .nav-dots {
-        right: 4px;
-        gap: 8px;
-      }
-
-      .nav-dot {
-        width: 8px;
-        height: 8px;
-      }
-
-      .footer {
-        gap: 12px;
-        padding: 10px 0 6px;
-      }
-
-      .footer a {
-        width: 32px;
-        height: 32px;
-      }
-
-      .footer svg {
-        width: 16px;
-        height: 16px;
-      }
-
-      .copyright {
-        font-size: 11px;
-        padding: 2px 0;
-      }
-    }
-  </style>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="assets/style.css" rel="stylesheet">
 </head>
 <body>
 
-  <!-- ===== BACKGROUND SLIDESHOW ===== -->
+  <!-- BACKGROUND SLIDESHOW -->
   <div class="bg-slideshow" id="bgSlideshow">
-    <div class="bg-slide active" style="background-image: url('assets/bg.webp');"></div>
-    <div class="bg-slide" style="background-image: url('https://w.wallhaven.cc/full/vg/wallhaven-vg9x7l.jpg');"></div>
-    <div class="bg-slide" style="background-image: url('https://w.wallhaven.cc/full/wq/wallhaven-wqo17q.jpg');"></div>
+    <div class="bg-slide active" style="background-image: url('assets/bg/0.webp');"></div>
+    <div class="bg-slide" style="background-image: url('assets/bg/1.webp');"></div>
   </div>
+  <div class="bg-overlay"></div>
 
-  <!-- ===== SIDE NAVIGATION DOTS ===== -->
+  <!-- NAV DOTS -->
   <nav class="nav-dots" id="navDots" role="navigation" aria-label="التنقل بين الأقسام">
     <a href="#section-download" class="nav-dot active" data-target="section-download" aria-label="التحميل">
       <span class="tooltip">التحميل</span>
@@ -945,93 +75,123 @@
     </a>
   </nav>
 
-  <!-- ===== SCROLL CONTAINER ===== -->
+  <!-- SCROLL CONTAINER -->
   <div class="scroll-container" id="scrollContainer">
 
-    <!-- ===== SECTION 1: DOWNLOAD & GALLERY ===== -->
+    <!-- ===== SECTION 1: DOWNLOAD ===== -->
     <section class="section section-download" id="section-download">
       <div class="hero">
-        <div class="subtitle">
-          <img src="assets/preview/RDR2.png" width="530" height="auto" alt="Red Dead Redemption 2 تعريب">
-        </div>
 
-        <div class="tabs-container">
+        <span class="badge">الإصدار 5.5</span>
+
+        <img class="hero-logo" src="assets/preview/RDR2.png" alt="Red Dead Redemption 2 تعريب">
+
+        <p class="hero-tagline">
+        </p>
+
+        <div class="glass-card">
           <div class="tabs">
-            <button class="tab-btn active" onclick="openTab(event, 'pc-download')">PC</button>
-            <button class="tab-btn" onclick="openTab(event, 'steam-download')">Steam Deck</button>
-            <button class="tab-btn" onclick="openTab(event, 'ps4-download')">PS4 & PS5</button>
+            <button class="tab-btn active" onclick="openTab(event, 'pc-download')">💻 PC</button>
+            <button class="tab-btn" onclick="openTab(event, 'steam-download')">🎮 Steam Deck</button>
+            <button class="tab-btn" onclick="openTab(event, 'ps4-download')">🕹️ PS4 & PS5</button>
           </div>
 
           <div class="tab-content active" id="pc-download">
-            <a href="https://github.com/emadadeldev/rtea/releases/download/1.7/RTEA.v1.7.exe" target="_blank" class="download-btn">
-              تحميل المثبت الآن
-            </a>
-            <p style="color: whitesmoke; font-size: 14px; margin-top: 20px; margin-bottom: 1px;">
-              أنقل المثبت إلى مجلد اللعبة وقم بتشغيله كمسؤول.
-            </p>
-            <p style="color: whitesmoke; font-size: 14px; margin-top: 5px;">
-              شغل لانشر روكستار كمسؤول (بعد تثبيت التعريب)
-            </p>
+            <div class="download-wrapper">
+              <a href="https://github.com/emadadeldev/rtea/releases/download/1.7/RTEA.v1.7.exe" target="_blank" class="download-btn">
+                <svg viewBox="0 0 24 24"><path d="M5 20h14v-2H5v2zM19 9h-4V3H9v6H5l7 7 7-7z"/></svg>
+                تحميل المثبت الآن
+              </a>
+              <p class="hint">
+                انقل المثبت إلى مجلد اللعبة وقم بتشغيله <strong>كمسؤول</strong><br>
+                ثم شغّل لانشر روكستار كمسؤول بعد التثبيت
+              </p>
+            </div>
           </div>
 
           <div class="tab-content" id="steam-download">
             <div class="steps">
               <p>1️⃣ افتح مجلد اللعبة</p>
-              <p>2️⃣ كلك يمين واضغط <b>"Open Terminal here"</b></p>
-              <p>3️⃣ الصق الأمر التالي واضغط Enter:</p>
+              <p>2️⃣ كلك يمين → <b>Open Terminal here</b></p>
+              <p>3️⃣ الصق الأمر التالي:</p>
               <div class="code-box">
                 <code>bash &lt;(curl -s https://rtea.emadadel4-a0a.workers.dev/?rtea-steamos)</code>
               </div>
-              <p>4️⃣ انتظر حتى الانتهاء ثم شغل اللعبة.</p>
+              <p>4️⃣ انتظر ثم شغّل اللعبة.</p>
             </div>
           </div>
 
           <div class="tab-content" id="ps4-download">
-            <p style="color: #a09080; font-size: 15px; padding: 8px 0; text-align: center;">
-            <a href="posts/console.html" target="_blank" class="download-btn">
-             روابط التحميل
-            </a>
-            </p>
+            <div class="download-wrapper">
+              <a href="posts/console.html" target="_blank" class="download-btn">
+                <svg viewBox="0 0 24 24"><path d="M5 20h14v-2H5v2zM19 9h-4V3H9v6H5l7 7 7-7z"/></svg>
+                روابط التحميل
+              </a>
+              <p class="hint">خاص بأجهزة البلايستيشن 4 و 5 المعدلة</p>
+            </div>
           </div>
         </div>
 
-        <!-- ===== DOWNLOAD COUNTER ===== -->
-        <div class="download-counter" id="downloadCounter">
-          <span class="icon"></span>
-          <span>عدد تحميلات التعريب:</span>
+        <div class="download-counter">
+          <span>عدد التحميلات:</span>
           <span class="number" id="downloadCount">0</span>
         </div>
 
-        <!-- ===== GALLERY ===== -->
         <div class="gallery-section">
-          <span class="gallery-title">📸 صور من اللعبة</span>
+          <span class="gallery-title">📸 لقطات من اللعبة</span>
           <div class="gallery-container" id="galleryContainer">
-            <div class="gallery-card" data-img="assets/preview/help.png">
-              <img class="gallery-img" src="assets/preview/help.png" alt="لقطة من تعريب ريد ديد" loading="lazy">
+            <div class="gallery-card" data-img="assets/preview/help.webp">
+              <img class="gallery-img" src="assets/preview/help.webp" alt="لقطة من تعريب ريد ديد" loading="lazy">
             </div>
-            <div class="gallery-card" data-img="assets/preview/menu.png">
-              <img class="gallery-img" src="assets/preview/menu.png" alt="لقطة من تعريب ريد ديد" loading="lazy">
+            <div class="gallery-card" data-img="assets/preview/menu.webp">
+              <img class="gallery-img" src="assets/preview/menu.webp" alt="لقطة من تعريب ريد ديد" loading="lazy">
             </div>
-            <div class="gallery-card" data-img="assets/preview/pausemenu.png">
-              <img class="gallery-img" src="assets/preview/pausemenu.png" alt="لقطة من تعريب ريد ديد" loading="lazy">
+            <div class="gallery-card" data-img="assets/preview/pausemenu.webp">
+              <img class="gallery-img" src="assets/preview/pausemenu.webp" alt="لقطة من تعريب ريد ديد" loading="lazy">
             </div>
           </div>
         </div>
 
-        <!-- ===== SCROLL DOWN INDICATOR ===== -->
         <div class="scroll-indicator" id="scrollIndicator">
           <span class="label">آراء اللاعبين</span>
-          <div class="arrow"></div>
+          <div class="mouse"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SECTION 2: FEEDBACK ===== -->
+    <section class="section section-feedback" id="section-feedback">
+      <div class="feedback-wrapper">
+
+        <div class="comments-section">
+          <h3 class="section-title">💬 آراء اللاعبين</h3>
+
+          <div class="comment-slider">
+            <div class="comment-display">
+              <span class="comment-text" id="commentText">افضل تعريب على الاطلاق</span>
+            </div>
+          </div>
+
+          <div class="comment-dots" id="dotsContainer"></div>
+          <div class="comment-counter" id="commentCounter">1 / 11</div>
         </div>
 
-        <!-- ===== FOOTER ===== -->
+        <div class="discord-widgets">
+          <iframe 
+            src="https://discord.com/widget?id=940552731725291530&theme=dark" 
+            width="340" height="420"
+            allowtransparency="true" frameborder="0"
+            sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts">
+          </iframe>
+          <iframe 
+            src="https://discord.com/widget?id=1467643335526187124&theme=dark" 
+            width="340" height="420"
+            allowtransparency="true" frameborder="0"
+            sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts">
+          </iframe>
+        </div>
+
         <div class="footer">
-
-          
-        <div class="copyright">
-          تم برمجة جميع الأدوات وتعديل المحرك بواسطة المطور <strong>عماد عادل</strong>.
-        </div>
-
           <a href="https://www.github.com/emadadeldev" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
               <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.108-.775.418-1.305.762-1.604-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
@@ -1049,51 +209,15 @@
           </a>
         </div>
 
-      </div>
-    </section>
-
-    <!-- ===== SECTION 2: COMMENTS & FOOTER ===== -->
-    <section class="section section-feedback" id="section-feedback">
-      <div class="comments-section">
-        <h3>💬 آراء اللاعبين</h3>
-
-        <div class="comment-slider">
-          <div class="comment-display">
-            <span class="comment-text" id="commentText">افضل تعريب على الاطلاق</span>
-          </div>
+        <div class="copyright">
+           جميع الأدوات وتعديل المحرك بواسطة المطور <strong>عماد عادل</strong>
         </div>
-
-        <!-- ===== DISCORD WIDGETS SIDE BY SIDE ===== -->
-        <div style="display: flex; justify-content: center; gap: 16px; flex-wrap: wrap; margin-bottom: 20px; width: 100%;">
-          <iframe 
-            src="https://discord.com/widget?id=940552731725291530&theme=dark" 
-            width="340" 
-            height="450" 
-            allowtransparency="true" 
-            frameborder="0" 
-            sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"
-            style="border-radius: 12px; max-width: 100%;">
-          </iframe>
-          <iframe 
-            src="https://discord.com/widget?id=1467643335526187124&theme=dark" 
-            width="340" 
-            height="450" 
-            allowtransparency="true" 
-            frameborder="0" 
-            sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"
-            style="border-radius: 12px; max-width: 100%;">
-          </iframe>
-        </div>
-
-        <div class="comment-dots" id="dotsContainer"></div>
-        <div class="comment-counter" id="commentCounter">1 / 3</div>
       </div>
-
     </section>
 
   </div>
 
-  <!-- ===== LIGHTBOX ===== -->
+  <!-- LIGHTBOX -->
   <div class="lightbox" id="lightbox">
     <button class="close-btn" id="closeLightbox">✕</button>
     <button class="nav-arrow prev" id="prevImage">›</button>
@@ -1103,17 +227,10 @@
   </div>
 
   <script>
-    // ===== TABS FOR DOWNLOAD =====
+    // ===== TABS =====
     function openTab(evt, tabName) {
-      var i, content, buttons;
-      content = document.getElementsByClassName("tab-content");
-      for (i = 0; i < content.length; i++) {
-        content[i].classList.remove("active");
-      }
-      buttons = document.getElementsByClassName("tab-btn");
-      for (i = 0; i < buttons.length; i++) {
-        buttons[i].classList.remove("active");
-      }
+      document.querySelectorAll(".tab-content").forEach(c => c.classList.remove("active"));
+      document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
       document.getElementById(tabName).classList.add("active");
       evt.currentTarget.classList.add("active");
     }
@@ -1121,17 +238,13 @@
     // ===== BACKGROUND SLIDESHOW =====
     const slides = document.querySelectorAll('.bg-slide');
     let currentSlide = 0;
-    const SLIDE_INTERVAL = 6000;
-
-    function nextSlide() {
+    setInterval(() => {
       slides[currentSlide].classList.remove('active');
       currentSlide = (currentSlide + 1) % slides.length;
       slides[currentSlide].classList.add('active');
-    }
+    }, 7000);
 
-    setInterval(nextSlide, SLIDE_INTERVAL);
-
-    // ===== SCROLL SNAP NAVIGATION DOTS =====
+    // ===== NAV DOTS & SCROLL =====
     const sections = document.querySelectorAll('.section');
     const navDots = document.querySelectorAll('.nav-dot');
     const scrollContainer = document.getElementById('scrollContainer');
@@ -1140,20 +253,11 @@
     function updateActiveDot() {
       const scrollTop = scrollContainer.scrollTop;
       const windowHeight = scrollContainer.clientHeight;
-
       let activeIndex = 0;
       sections.forEach((section, index) => {
-        const sectionTop = section.offsetTop;
-        if (scrollTop >= sectionTop - windowHeight / 2) {
-          activeIndex = index;
-        }
+        if (scrollTop >= section.offsetTop - windowHeight / 2) activeIndex = index;
       });
-
-      navDots.forEach((dot, index) => {
-        dot.classList.toggle('active', index === activeIndex);
-      });
-
-      // Hide scroll indicator when user scrolls down or is on second section
+      navDots.forEach((dot, index) => dot.classList.toggle('active', index === activeIndex));
       if (activeIndex === 1 || scrollTop > windowHeight * 0.1) {
         scrollIndicator.classList.add('hidden');
       } else {
@@ -1163,42 +267,32 @@
 
     scrollContainer.addEventListener('scroll', updateActiveDot);
 
-    navDots.forEach((dot) => {
+    navDots.forEach(dot => {
       dot.addEventListener('click', function(e) {
         e.preventDefault();
-        const targetId = this.getAttribute('data-target');
-        const targetSection = document.getElementById(targetId);
-        if (targetSection) {
-          targetSection.scrollIntoView({ behavior: 'smooth' });
-        }
+        const target = document.getElementById(this.getAttribute('data-target'));
+        if (target) target.scrollIntoView({ behavior: 'smooth' });
       });
     });
 
-    // Click on indicator to scroll down
-    scrollIndicator.addEventListener('click', function() {
-      const nextSection = sections[1];
-      if (nextSection) {
-        nextSection.scrollIntoView({ behavior: 'smooth' });
-      }
+    scrollIndicator.addEventListener('click', () => {
+      sections[1]?.scrollIntoView({ behavior: 'smooth' });
     });
 
     setTimeout(updateActiveDot, 100);
 
-    // ===== FETCH DOWNLOAD COUNT =====
+    // ===== DOWNLOAD COUNTER =====
     async function fetchDownloadCount() {
       const countElement = document.getElementById('downloadCount');
       try {
         const response = await fetch('https://rtea.emadadel4-a0a.workers.dev/?count');
-        if (!response.ok) throw new Error('Network response was not ok');
+        if (!response.ok) throw new Error('Network error');
         const data = await response.text();
-        const formatted = Number(data).toLocaleString();
-        countElement.textContent = formatted;
+        countElement.textContent = Number(data).toLocaleString();
       } catch (error) {
-        console.error('Error fetching download count:', error);
         countElement.textContent = '39,693';
       }
     }
-
     fetchDownloadCount();
 
     // ===== LIGHTBOX =====
@@ -1224,7 +318,7 @@
       lightboxImg.setAttribute('src', imageSources[currentImageIndex]);
       lightbox.classList.add('active');
       document.body.style.overflow = 'hidden';
-      updateCounter();
+      counter.textContent = `${currentImageIndex + 1} / ${imageSources.length}`;
     }
 
     function closeLightbox() {
@@ -1232,40 +326,21 @@
       document.body.style.overflow = '';
     }
 
-    function updateCounter() {
-      counter.textContent = `${currentImageIndex + 1} / ${imageSources.length}`;
-    }
-
-    function showPrev() {
-      openLightbox(currentImageIndex - 1);
-    }
-
-    function showNext() {
-      openLightbox(currentImageIndex + 1);
-    }
-
     galleryCards.forEach((card, index) => {
-      card.addEventListener('click', function(e) {
-        e.preventDefault();
-        openLightbox(index);
-      });
+      card.addEventListener('click', e => { e.preventDefault(); openLightbox(index); });
     });
 
     closeBtn.addEventListener('click', closeLightbox);
-    prevBtn.addEventListener('click', showPrev);
-    nextBtn.addEventListener('click', showNext);
+    prevBtn.addEventListener('click', () => openLightbox(currentImageIndex - 1));
+    nextBtn.addEventListener('click', () => openLightbox(currentImageIndex + 1));
 
-    lightbox.addEventListener('click', function(e) {
-      if (e.target === lightbox) {
-        closeLightbox();
-      }
-    });
+    lightbox.addEventListener('click', e => { if (e.target === lightbox) closeLightbox(); });
 
-    document.addEventListener('keydown', function(e) {
+    document.addEventListener('keydown', e => {
       if (!lightbox.classList.contains('active')) return;
       if (e.key === 'Escape') closeLightbox();
-      if (e.key === 'ArrowLeft') showPrev();
-      if (e.key === 'ArrowRight') showNext();
+      if (e.key === 'ArrowLeft') openLightbox(currentImageIndex - 1);
+      if (e.key === 'ArrowRight') openLightbox(currentImageIndex + 1);
     });
 
     // ===== COMMENTS SLIDER =====
@@ -1276,12 +351,11 @@
       "الترجمة أغلبها ممتازة وسلسة وما حسيت اكو شي يأثر على تجربة اللعب وحتى النواقص بسيطة جدا مقارنة بحجم الشغل.",
       "تعريب جميل متعوب عليه والله افضل معربين.",
       "التعريب هو الي خلاني ارجع اكمل اللعبة وافهمها اكثر، بوركت جهودكم.",
-      "ترجمة جميلة  والمفردات مختاره بعنايه والخط رائع وترجمة فعلا  يستحقها الاعب العربي . شكراً لكم ولجهودكم وجهد كل فرد ساهم لو بشيء بسيط واتمنى نشوف المزيد من ابداعاتكم وعملكم.",
+      "ترجمة جميلة والمفردات مختاره بعنايه والخط رائع وترجمة فعلا يستحقها الاعب العربي. شكراً لكم ولجهودكم وجهد كل فرد ساهم لو بشيء بسيط واتمنى نشوف المزيد من ابداعاتكم وعملكم.",
       "نمبر وان.",
-      "التعريب هذا مو اي تعريب هذا اضخم مشروع تعريب في تاريخ الساحة .اتمنا من هذا الفريق المبدع الا يترك حرف واحد في هذه التحفة الفنية الا ويعربه .وفور انتهاء النسخة النهائية انا سألف بهذا التعريب واتفاخر بهي حول العالم .ليشوفو عشق وعظمة اللاعب العربي.",
-      "التعريب هذا لاتصفه اي كلمة،  اعظم تعريب قد رأته عيني حرفياً ولا غلطه وحتى لو رأيت غلطه بيصححها دقة التعريب ، العب اللعبه وكأنها معربه من الاساس حرفياً تعريب اقل اقل اقل مايُقال عنه عظيم ومثال للفرق الاخرى ان ممكن يتم تعريب اي لعبه بدقه عاليه زي هذا التعريب.",
-      "تعريب احترافي، شكرا على المجهود ويرحم والديكم.",
-      "بالنسبه لي من افضل التعريبات اللي جربتها وخلت تجربتي في اللعبه مختلفه جدا من حوارات وكلام اشكركم على التعريب واتمنى ان شاء الله انكم تكملون في العاب غير ردد معا ما في العاب زي ردد ولن تصبح ردد مشكورين والله يوفقكم ويسعدكم."
+      "التعريب هذا مو اي تعريب هذا اضخم مشروع تعريب في تاريخ الساحة. اتمنا من هذا الفريق المبدع الا يترك حرف واحد في هذه التحفة الفنية الا ويعربه.",
+      "التعريب هذا لاتصفه اي كلمة، اعظم تعريب قد رأته عيني حرفياً ولا غلطه وحتى لو رأيت غلطه بيصححها دقة التعريب، العب اللعبه وكأنها معربه من الاساس.",
+      "بالنسبه لي من افضل التعريبات اللي جربتها وخلت تجربتي في اللعبه مختلفه جدا من حوارات وكلام اشكركم على التعريب واتمنى ان شاء الله انكم تكملون في العاب غير ردد."
     ];
 
     let currentCommentIndex = 0;
@@ -1293,9 +367,9 @@
     const dotsContainer = document.getElementById('dotsContainer');
 
     comments.forEach((_, i) => {
-      const dot = document.createElement('span');
+      const dot = document.createElement('button');
       dot.className = 'dot' + (i === 0 ? ' active' : '');
-      dot.dataset.index = i;
+      dot.setAttribute('aria-label', `رأي ${i + 1}`);
       dot.addEventListener('click', () => {
         stopAutoPlay();
         goToComment(i);
@@ -1308,17 +382,16 @@
 
     function goToComment(index) {
       currentCommentIndex = (index + comments.length) % comments.length;
-      commentText.textContent = comments[currentCommentIndex];
+      commentText.style.opacity = '0';
+      setTimeout(() => {
+        commentText.textContent = comments[currentCommentIndex];
+        commentText.style.opacity = '1';
+      }, 200);
       counterElem.textContent = `${currentCommentIndex + 1} / ${comments.length}`;
-
-      dots.forEach((dot, i) => {
-        dot.classList.toggle('active', i === currentCommentIndex);
-      });
+      dots.forEach((dot, i) => dot.classList.toggle('active', i === currentCommentIndex));
     }
 
-    function nextComment() {
-      goToComment(currentCommentIndex + 1);
-    }
+    function nextComment() { goToComment(currentCommentIndex + 1); }
 
     function startAutoPlay() {
       if (autoPlayInterval) clearInterval(autoPlayInterval);
@@ -1326,16 +399,13 @@
     }
 
     function stopAutoPlay() {
-      if (autoPlayInterval) {
-        clearInterval(autoPlayInterval);
-        autoPlayInterval = null;
-      }
+      if (autoPlayInterval) { clearInterval(autoPlayInterval); autoPlayInterval = null; }
     }
 
     const commentsSection = document.querySelector('.comments-section');
     commentsSection.addEventListener('mouseenter', stopAutoPlay);
     commentsSection.addEventListener('mouseleave', startAutoPlay);
-    commentsSection.addEventListener('touchstart', stopAutoPlay);
+    commentsSection.addEventListener('touchstart', stopAutoPlay, { passive: true });
     commentsSection.addEventListener('touchend', startAutoPlay);
 
     goToComment(0);
