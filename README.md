@@ -1,20 +1,18 @@
 
-<div align="center">
+# DMCA Disclaimer
 
-# ༺ تعريب ريد ديد ريدمبشن 2 ༻
+This project is an unofficial Arabic localization project for the video game **Red Dead Redemption 2**, created by the Redemption Team and developed by Emad Adel to provide players with an Arabic-language gaming experience.
 
-Redemption Team & Emad Adel 
+We do not claim ownership of **Red Dead Redemption 2**, its trademarks, copyrights, or any of its original content. All rights related to the game, its name, logos, and original materials belong to their respective copyright and intellectual property owners.
 
-[تنزيل احدث نسخة من المثبت](https://github.com/emadadeldev/rtea/releases)
+This project is not affiliated with, endorsed by, sponsored by, or officially associated with **Rockstar Games** or **Take-Two Interactive** in any way.
 
-</div>
+---
 
-![1](/steps/wel.PNG)
+# إخلاء المسؤولية بموجب قانون الألفية للملكية الرقمية (DMCA)
 
-![2](/steps/names.PNG)
+هذا المشروع تعريب غير رسمي للعبة Red Dead Redemption 2، تم إنشاؤه بواسطة فريق Redemption و تطوير عماد عادل بهدف توفير تجربة لعب باللغة العربية.
 
-![3](/steps/accept.PNG)
+نحن لا ندّعي ملكية لعبة Red Dead Redemption 2 أو علاماتها التجارية أو حقوق النشر الخاصة بها. جميع الحقوق المتعلقة باللعبة وأسمائها وشعاراتها ومحتوياتها الأصلية تعود إلى أصحاب الحقوق المعنيين.
 
-![4](/steps/download.PNG)
-
-![5](/steps/op.PNG)
+هذا المشروع غير تابع لشركة Rockstar Games أو Take-Two Interactive ولا يمثل أي تأييد رسمي منهما.
