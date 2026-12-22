@@ -156,9 +156,8 @@ main { min-height: calc(100vh - 92px); }
     font-style: normal;
 }
 .hero h1.hero-logo {
-    width: min(460px, 100%);
-    max-width: none;
-    margin: 18px 0 20px auto;
+    width: 555px;
+    margin: 20px -50px 20px auto;
     font-size: 0;
     line-height: 0;
     letter-spacing: 0;
@@ -172,6 +171,7 @@ main { min-height: calc(100vh - 92px); }
     margin-left: auto;
     filter: drop-shadow(0 12px 28px rgba(0, 0, 0, .55));
 }
+
 .hero-description {
     max-width: 560px;
     margin: 0;
@@ -229,8 +229,9 @@ main { min-height: calc(100vh - 92px); }
 .feature-row span { color: #85847d; font-size: 10px; margin-top: 3px; }
 
 .download-card {
-    min-height: 440px;
-    padding: 22px;
+    min-height: auto;
+    padding: 20px;
+    width: 600px;
     background: rgba(19,19,16,.94);
     border: 1px solid rgba(255,255,255,.11);
     border-top: 3px solid var(--red);
@@ -312,7 +313,7 @@ main { min-height: calc(100vh - 92px); }
     cursor: pointer;
     font-size: 9px;
 }
-.hint { margin: 14px 0 0; color: #85857e; font-size: 11px; line-height: 1.9; }
+.hint { margin: 14px 0 0; color: var(--gold); font-size: 14px;  }
 .steps { color: #bbb9b1; font-size: 12px; }
 .steps p { margin: 7px 0; }
 .steps b { display: inline-block; width: 28px; color: var(--red-bright); direction: ltr; }
@@ -526,6 +527,130 @@ footer { border-top: 1px solid rgba(255,255,255,.08); background: #0b0b09; }
 .quote-loading-screen p { margin: 16px 0 0; color: var(--gold); font-size: 10px; letter-spacing: 3px; }
 .loading-mark { width: 54px; height: 54px; border: 1px solid rgba(201,178,124,.35); border-top-color: var(--red-bright); border-radius: 50%; animation: spin 1s linear infinite; }
 .quote-loading-screen.leaving { visibility: hidden; opacity: 0; pointer-events: none; }
+
+
+
+
+/* VirusTotal Security Card */
+.vt-card {
+    min-height: 76px;
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-top: 12px;
+    padding: 12px 14px;
+    direction: rtl;
+    background: rgba(255,255,255,.025);
+    border: 1px solid rgba(255,255,255,.10);
+    border-right: 3px solid #4c9b75;
+    transition: .25s ease;
+}
+
+.vt-card:hover {
+    background: rgba(76,155,117,.08);
+    border-color: rgba(76,155,117,.4);
+    transform: translateY(-2px);
+}
+
+.vt-icon {
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    background: rgba(76,155,117,.12);
+    color: #75c99a;
+}
+
+.vt-icon svg {
+    width: 23px;
+    height: 23px;
+}
+
+.vt-info {
+    min-width: 0;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.vt-info strong {
+    color: #e8e7df;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.vt-info span {
+    color: #85857e;
+    font-size: 10px;
+    line-height: 1.7;
+}
+
+.vt-action {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    flex-shrink: 0;
+    color: #75c99a;
+    font-size: 10px;
+    font-weight: 800;
+}
+
+.vt-action span:last-child {
+    font-size: 15px;
+}
+
+@media (max-width: 520px) {
+    .vt-card {
+        gap: 9px;
+        padding: 10px;
+    }
+
+    .vt-info strong {
+        font-size: 11px;
+    }
+
+    .vt-info span {
+        font-size: 9px;
+    }
+
+    .vt-action {
+        font-size: 9px;
+    }
+}
+
+.sha256-card {
+    margin-top: 10px;
+}
+
+.sha256-card .vt-info code {
+    display: block;
+    color: #aaa99f;
+    font-family: monospace;
+    font-size: 9px;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+    user-select: all;
+}
+
+.copy-hash {
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+    font-family: inherit;
+    white-space: nowrap;
+}
+
+.copy-hash:hover {
+    color: #a4e4bd;
+}
+
+@media (max-width: 520px) {
+    .sha256-card .vt-info code {
+        font-size: 8px;
+    }
+}
 @keyframes spin { to { transform: rotate(360deg); } }
 
 @media (max-width: 980px) {
