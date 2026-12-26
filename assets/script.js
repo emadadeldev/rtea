@@ -24,31 +24,6 @@ document.querySelectorAll("[data-tab-target]").forEach(button => {
 
 activateTab("pc");
 
-const gameQuotes = [
-    "في طريق الخلاص، قد تكون أصعب المعارك تلك التي نخوضها مع أنفسنا.",
-    "الغرب لا ينسى خطاك، لكنه يمنحك فرصة لتختار خطوتك التالية.",
-    "حين يتغير العالم من حولك، يبقى الوفاء هو الاختبار الأصعب.",
-    "ليس الماضي ما يحددك، بل ما تختار أن تفعله بعده.",
-    "وسط الفوضى، قد تكون لحظة رحمة أقوى من صوت الرصاص."
-];
-
-const quoteLoadingScreen = document.getElementById("quoteLoadingScreen");
-if (quoteLoadingScreen) {
-    const gameQuote = document.getElementById("gameQuote");
-    if (gameQuote) {
-        gameQuote.textContent = gameQuotes[Math.floor(Math.random() * gameQuotes.length)];
-    }
-    const startedAt = Date.now();
-    const closeLoading = () => {
-        const remaining = Math.max(1400 - (Date.now() - startedAt), 0);
-        setTimeout(() => {
-            quoteLoadingScreen.classList.add("leaving");
-            setTimeout(() => quoteLoadingScreen.remove(), 500);
-        }, remaining);
-    };
-    if (document.readyState === "complete") closeLoading();
-    else window.addEventListener("load", closeLoading, { once: true });
-}
 
 const slides = [...document.querySelectorAll(".bg-slide")];
 if (slides.length > 1) {
