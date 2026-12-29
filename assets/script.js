@@ -11,19 +11,18 @@ function activateTab(tabName) {
 }
 
 tabs.forEach(tab => {
-    tab.addAttribute = "aria-selected";
     tab.addEventListener("click", () => activateTab(tab.dataset.tab));
 });
 
 document.querySelectorAll("[data-tab-target]").forEach(button => {
     button.addEventListener("click", () => {
         activateTab(button.dataset.tabTarget);
-        document.querySelector(".download-card")?.scrollIntoView({ behavior: "smooth", block: "center" });
+        document.querySelector(".download-clean, .download-dock, .download-card")
+            ?.scrollIntoView({ behavior: "smooth", block: "center" });
     });
 });
 
 activateTab("pc");
-
 
 const slides = [...document.querySelectorAll(".bg-slide")];
 if (slides.length > 1) {
@@ -43,7 +42,10 @@ if (downloadCount) {
             return response.text();
         })
         .then(count => {
-            downloadCount.textContent = Number(count).toLocaleString("en-US");
+            const parsed = Number(count.trim());
+            downloadCount.textContent = Number.isFinite(parsed)
+                ? parsed.toLocaleString("en-US")
+                : "—";
         })
         .catch(() => {
             downloadCount.textContent = "—";
@@ -52,26 +54,35 @@ if (downloadCount) {
 
 const copyChecksum = document.getElementById("copyChecksum");
 copyChecksum?.addEventListener("click", async () => {
-    const checksum = document.getElementById("checksum")?.textContent.trim();
+    const checksum =
+        copyChecksum.dataset.hash?.trim() ||
+        document.getElementById("checksum")?.textContent.trim();
     if (!checksum) return;
+    const originalLabel = copyChecksum.textContent;
     try {
         await navigator.clipboard.writeText(checksum);
         copyChecksum.textContent = "تم النسخ";
-        setTimeout(() => { copyChecksum.textContent = "نسخ"; }, 1600);
+        setTimeout(() => { copyChecksum.textContent = originalLabel; }, 1600);
     } catch {
         copyChecksum.textContent = "فشل النسخ";
+        setTimeout(() => { copyChecksum.textContent = originalLabel; }, 1600);
     }
 });
 
 const lightbox = document.getElementById("lightbox");
 const lightboxImage = document.getElementById("lightboxImage");
 const closeLightbox = document.getElementById("closeLightbox");
+const dmcaModal = document.getElementById("dmcaModal");
+const dmcaLink = document.getElementById("dmcaLink");
+const closeDmca = document.getElementById("closeDmca");
+let lastFocusedBeforeModal = null;
 
 document.querySelectorAll(".gallery-item").forEach(button => {
     button.addEventListener("click", () => {
         const image = button.querySelector("img");
         if (!lightbox || !lightboxImage || !image) return;
-        lightboxImage.src = image.src;
+        lastFocusedBeforeModal = button;
+        lightboxImage.src = image.currentSrc || image.src;
         lightboxImage.alt = image.alt;
         lightbox.classList.add("open");
         document.body.style.overflow = "hidden";
@@ -81,16 +92,16 @@ document.querySelectorAll(".gallery-item").forEach(button => {
 
 function closeLightboxModal() {
     lightbox?.classList.remove("open");
-    if (!dmcaModal?.classList.contains("open")) document.body.style.overflow = "";
+    if (!dmcaModal?.classList.contains("open")) {
+        document.body.style.overflow = "";
+        lastFocusedBeforeModal?.focus();
+        lastFocusedBeforeModal = null;
+    }
 }
 closeLightbox?.addEventListener("click", closeLightboxModal);
 lightbox?.addEventListener("click", event => {
     if (event.target === lightbox) closeLightboxModal();
 });
-
-const dmcaModal = document.getElementById("dmcaModal");
-const dmcaLink = document.getElementById("dmcaLink");
-const closeDmca = document.getElementById("closeDmca");
 
 function openDmca() {
     if (!dmcaModal) return;
@@ -132,16 +143,20 @@ const dotsContainer = document.getElementById("dotsContainer");
 const commentsSection = document.querySelector(".reviews-section");
 let commentIndex = 0;
 let autoPlay = null;
+let commentFadeTimer = null;
 
 function goToComment(index) {
     if (!commentText) return;
     commentIndex = (index + comments.length) % comments.length;
+    clearTimeout(commentFadeTimer);
     commentText.style.opacity = "0";
-    setTimeout(() => {
+    commentFadeTimer = setTimeout(() => {
         commentText.textContent = comments[commentIndex];
         commentText.style.opacity = "1";
     }, 180);
-    if (counterElem) counterElem.textContent = `${String(commentIndex + 1).padStart(2, "0")} / ${String(comments.length).padStart(2, "0")}`;
+    if (counterElem) {
+        counterElem.textContent = `${String(commentIndex + 1).padStart(2, "0")} / ${String(comments.length).padStart(2, "0")}`;
+    }
     dotsContainer?.querySelectorAll(".dot").forEach((dot, dotIndex) => {
         dot.classList.toggle("active", dotIndex === commentIndex);
     });
@@ -181,9 +196,6 @@ if (commentText && dotsContainer) {
 
 document.addEventListener("keydown", event => {
     if (event.key !== "Escape") return;
-    lightbox?.classList.remove("open");
+    if (lightbox?.classList.contains("open")) closeLightboxModal();
     if (dmcaModal?.classList.contains("open")) closeDmcaModal();
-    if (!dmcaModal?.classList.contains("open") && !lightbox?.classList.contains("open")) {
-        document.body.style.overflow = "";
-    }
 });
