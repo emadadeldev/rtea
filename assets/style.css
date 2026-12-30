@@ -263,7 +263,7 @@ main { min-height: calc(100vh - 92px); }
 .text-action:hover { text-decoration: underline; }
 
 .hint {
-    max-width: 560px;
+    max-width: 100%;
     margin: 14px auto 0;
     color: #8f8d85;
     font-size: 12px;
