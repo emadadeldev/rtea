@@ -63,23 +63,14 @@
 </head>
 <body>
     <div class="bg-slideshow" aria-hidden="true">
-        <div class="bg-video">
-            <iframe
-                src="https://www.youtube-nocookie.com/embed/aoVpCBaucm0?autoplay=1&mute=1&loop=1&playlist=aoVpCBaucm0&controls=0&showinfo=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&disablekb=1"
-                title=""
-                tabindex="-1"
-                aria-hidden="true"
-                frameborder="0"
-                allow="autoplay; encrypted-media; picture-in-picture"
-                referrerpolicy="strict-origin-when-cross-origin"></iframe>
-        </div>
+        <div class="bg-slide active" style="background-image:url('assets/bg/default.webp')"></div>
     </div>
     <div class="page-grain" aria-hidden="true"></div>
 
     <header class="site-header">
         <div class="header-inner">
             <a class="brand" href="#" aria-label="العودة إلى البداية">
-                <span class="brand-badge">الإصدار 5.5</span>
+                <span class="brand-badge">الإصدار 5.6</span>
                 <img src="assets/preview/RDR2.png" alt="Red Dead Redemption 2">
             </a>
 
@@ -114,13 +105,14 @@
                     <div class="clean-tabs" role="tablist" aria-label="منصات التحميل">
                         <button class="tab active" type="button" role="tab" aria-selected="true" aria-controls="pc" data-tab="pc">PC</button>
                         <button class="tab" type="button" role="tab" aria-selected="false" aria-controls="steam" data-tab="steam">Steam Deck</button>
-                        <button class="tab" type="button" role="tab" aria-selected="false" aria-controls="console" data-tab="console">PS4 / PS5</button>
+                        <button class="tab" type="button" role="tab" aria-selected="false" aria-controls="console" data-tab="console">PS4</button>
+                        <button class="tab" type="button" role="tab" aria-selected="false" aria-controls="console" data-tab="PS5">PS5</button>
                     </div>
 
                     <div class="tab-content active" id="pc" role="tabpanel">
                         <div class="clean-cta-row">
                             <a class="download-btn" href="https://emadadeldev.gitlab.io/rtea/RTEA.exe" target="_blank" rel="noopener noreferrer">
-                                <span>تحميل المثبت</span>
+                                <span>تنزيل المثبت</span>
                                 <span aria-hidden="true">↓</span>
                             </a>
                         </div>
@@ -141,12 +133,25 @@
 
                     <div class="tab-content" id="console" role="tabpanel">
                         <div class="clean-cta-row">
-                            <a class="download-btn" href="https://emadadeldev.gitlab.io/rtea/update.elf" target="_blank" rel="noopener noreferrer">
-                                <span>تحميل (قريبا)</span>
+                            <a class="download-btn" href="https://emadadeldev.gitlab.io/rtea/RTEA.v5.6.full.ps4.elf" target="_blank" rel="noopener noreferrer">
+                                <span>تنزيل الملف</span>
                                 <span aria-hidden="true">↓</span>
                             </a>
                         </div>
-                        <p class="hint">النسخة الخاصة بأجهزة PlayStation 4 وPlayStation 5 المعدلة.</p>
+                        <p class="hint">
+                            النسخة لـ جهاز PlayStation 4 المعدل
+                        </p>
+                    </div>
+                    <div class="tab-content" id="PS5" role="tabpanel">
+                        <div class="clean-cta-row">
+                            <a class="download-btn" href="https://emadadeldev.gitlab.io/rtea/RTEA.v5.6.full.ps5.elf" target="_blank" rel="noopener noreferrer">
+                                <span>تنزيل الملف</span>
+                                <span aria-hidden="true">↓</span>
+                            </a>
+                        </div>
+                        <p class="hint">
+                            النسخة لـ جهاز PlayStation 5 المعدل
+                        </p>
                     </div>
                 </div>
 

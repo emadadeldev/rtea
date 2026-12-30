@@ -23,21 +23,11 @@ button, a { font-family: inherit; }
 a { color: inherit; text-decoration: none; }
 button { color: inherit;  border-radius: 25px;}
 
-/* Background video replaces slideshow */
-.bg-video {
+.bg-slideshow {
     position: fixed;
     inset: 0;
     z-index: -3;
-    overflow: hidden;
-}
-.bg-video iframe {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    transform: scale(1.08);
-    -webkit-transform: scale(1.08);
+    background: #0b0b09;
 }
 .bg-slide {
     position: absolute;
